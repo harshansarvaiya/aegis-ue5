@@ -1,0 +1,29 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.4",
+	"Category": "",
+	"Description": "AEGIS UE5 — Next-Gen Unreal Engine 5 (Lumen / Virtual Shadow Maps / Chaos) Starter Architecture featuring Tony Stark, Suit Assembly & Recall, GTA-inspired Locomotion, and Destructible Skyline.",
+	"Modules": [
+		{
+			"Name": "AegisUE5",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine"
+			]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "EnhancedInput",
+			"Enabled": true
+		},
+		{
+			"Name": "GLTFImporter",
+			"Enabled": true
+		}
+	],
+	"TargetPlatforms": [
+		"Windows"
+	]
+}
